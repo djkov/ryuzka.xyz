@@ -1,309 +1,110 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TÉRMINOS Y CONDICIONES - RYUZKA.XYZ</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=VT323&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Términos y condiciones de Ryuzka</title>
+<meta name="description" content="Cómo trabajo, precios, reembolsos y límites de las comisiones de Ryuzka.">
+<meta name="theme-color" content="#070707">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;800&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
 </head>
 <body>
-    <div class="container">
-        <!-- Header with animated title -->
-        <header class="header">
-            <div class="glitch-container">
-                <h1 class="glitch" data-text="RYUZKA.XYZ">RYUZKA.XYZ</h1>
-            </div>
-            <div class="subtitle">
-                <span class="typing-text">TÉRMINOS Y CONDICIONES</span>
-                <span class="cursor">|</span>
-            </div>
-        </header>
 
-        <!-- Navigation -->
-        <nav class="nav">
-            <div class="nav-container">
-                <a href="index.html" class="nav-link">INICIO</a>
-                <a href="terminos.html" class="nav-link active">TÉRMINOS</a>
-                <a href="gallery.html" class="nav-link">GALERÍA</a>
-                <a href="merch.html" class="nav-link">MERCH</a>
-                <a href="status.html" class="nav-link">ESTADO</a>
-            </div>
-        </nav>
+<div class="tape" aria-hidden="true"></div>
+<div class="headnoise" aria-hidden="true"></div>
+<div class="tear" aria-hidden="true"></div>
+<div class="osd tl" aria-hidden="true" id="mode">PLAY ▶</div>
+<div class="osd tr" aria-hidden="true">CH 04</div>
+<div class="osd bl" aria-hidden="true" id="clock">SP 00:00:00</div>
+<div class="osd br" aria-hidden="true" data-estado="corto"></div>
 
-        <!-- Main Content -->
-        <main class="main-content">
-            <!-- Introduction -->
-            <div class="terms-box">
-                <div class="box-header">
-                    <span class="window-controls">
-                        <span class="control close"></span>
-                        <span class="control minimize"></span>
-                        <span class="control maximize"></span>
-                    </span>
-                    <span class="window-title">terms_conditions.txt</span>
-                </div>
-                <div class="box-content">
-                    <h2 class="section-title">TÉRMINOS Y CONDICIONES</h2>
-                    <p class="intro-text">
-                        ¡Hola! Muchas gracias por interesarte en mi trabajo! Mi nombre es <span class="highlight">Ryuzka</span>. 
-                        En esta sección puedes encontrar los términos y condiciones de mi trabajo, así como mis protocolos de trabajo. 
-                        Me gustaría empezar por mencionar que intento que el ambiente en cuanto comenzamos a trabajar desde el día cero sea agradable, 
-                        soy fiel a la filosofía de la reciprocidad, me gusta tratar a las personas como a mi me gustaría ser tratado, simple.
-                    </p>
-                    <div class="divider">
-                        <span class="divider-text">DICHO ESTO VEAMOS COMO ES TRABAJAR CONMIGO</span>
-                    </div>
-                </div>
-            </div>
+<nav class="menu" aria-label="Principal">
+  <a href="index.html">INICIO</a>
+  <a href="gallery.html">GALERÍA</a>
+  <a href="index.html#precios">PRECIOS</a>
+  <a href="merch.html">MERCH</a>
+  <a href="terminos.html" aria-current="page">TÉRMINOS</a>
+  <a href="status.html">ESTADO</a>
+  <a href="#contacto">CONTACTO</a>
+</nav>
 
-            <!-- First Contact -->
-            <div class="section-box">
-                <div class="box-header">
-                    <span class="window-controls">
-                        <span class="control close"></span>
-                        <span class="control minimize"></span>
-                        <span class="control maximize"></span>
-                    </span>
-                    <span class="window-title">first_contact.exe</span>
-                </div>
-                <div class="box-content">
-                    <h3 class="subsection-title">PRIMER CONTACTO</h3>
-                    <p class="content-text">
-                        Una vez contactas conmigo a través de mis redes, el primer paso es hacer una lluvia de ideas sobre como te gustaría tu dibujo, 
-                        retroalimentación, delimitar el espacio de posibilidades y sentar bases para el desarrollo del dibujo, así como decidimos el precio. 
-                        La tabla de precios está justo aquí abajo, en caso requieras algo mucho más complicado o algo más sencillo podemos negociar el precio:
-                    </p>
-                    
-                    <!-- Price Table Placeholder -->
-                    <div class="price-table-placeholder">
-                        <div class="placeholder-header">
-                            <span class="placeholder-icon">💰</span>
-                            <span class="placeholder-text">TABLA DE PRECIOS</span>
-                        </div>
-                        <div class="placeholder-content">
-                            <p class="placeholder-note">[IMAGEN DE REFERENCIA DE PRECIOS]</p>
-                            <p class="contact-note">Contacta para obtener la tabla de precios actualizada</p>
-                        </div>
-                    </div>
+<main>
+<header class="page-head">
+  <h1>Términos</h1>
+  <div class="text">
+    <p>¡Hola! ¡Muchas gracias por interesarte en mi trabajo! Mi nombre es <strong>Ryuzka</strong>. En esta sección puedes encontrar los términos y condiciones de mi trabajo, así como mis protocolos de trabajo.</p>
+    <p>Me gustaría empezar por mencionar que intento que el ambiente en cuanto comenzamos a trabajar desde el día cero sea agradable. Soy fiel a la filosofía de la reciprocidad: me gusta tratar a las personas como a mí me gustaría ser tratado, simple.</p>
+  </div>
+</header>
 
-                    <p class="content-text">
-                        Posteriormente pactamos horarios de contacto. ¿Por qué hacer esto? No me gusta molestar a cada rato, entonces me gusta tener un horario fijo 
-                        para que puedas tener libertad para que puedas responder a los progresos y enfocar el dibujo a como lo imaginas. 
-                        De igual forma así puedo acomodar mis tiempos de trabajo y de mis estudios (aún estoy cursando mis estudios superiores).
-                    </p>
-                </div>
-            </div>
-
-            <!-- Development and Feedback -->
-            <div class="section-box">
-                <div class="box-header">
-                    <span class="window-controls">
-                        <span class="control close"></span>
-                        <span class="control minimize"></span>
-                        <span class="control maximize"></span>
-                    </span>
-                    <span class="window-title">development.bat</span>
-                </div>
-                <div class="box-content">
-                    <h3 class="subsection-title">DESARROLLO Y RETROALIMENTACIÓN</h3>
-                    <p class="content-text">
-                        Una vez el primer contacto, <strong class="important-text">pagas tu comisión y establecemos horarios</strong> para no interrumpir en nuestras actividades, 
-                        ¡comenzamos el trabajo! porque no solamente es mío, este dibujo es un trabajo colaborativo entre nosotros, 
-                        el tiempo de desarrollo puede variar dependiendo de la complejidad de la pieza, 
-                        <strong class="important-text">normalmente no tardo más de dos semanas en una comisión.</strong>
-                    </p>
-
-                    <div class="warning-box">
-                        <span class="warning-icon">⚠️</span>
-                        <span class="warning-text">Pero si ocurriese cualquier eventualidad se te avisará y se retomará en el menor tiempo posible.</span>
-                    </div>
-
-                    <p class="content-text">
-                        La retroalimentación y el progreso será diario o en su defecto cada dos días, normalmente los fines de semana (Sábados y Domingos) 
-                        los descanso totalmente, tanto de la Universidad como de mis comisiones. Pero si por ejemplo me llegase una idea para complementar 
-                        o seguir con el dibujo, habría retroalimentación. Pero tú tranquilamente eres libre de responderme hasta el Lunes.
-                    </p>
-
-                    <h4 class="process-title">¿Cómo hago mis dibujos?</h4>
-
-                    <!-- Process Steps -->
-                    <div class="process-steps">
-                        <div class="step">
-                            <div class="step-header">
-                                <span class="step-number">01</span>
-                                <span class="step-title">LLUVIA DE IDEAS</span>
-                            </div>
-                            <p class="step-content">
-                                Platicamos la idea general del dibujo, comentamos poses, cantidad de OC's o personajes, 
-                                así como referencias o esquemas de colores, el tamaño, si requieres una resolución especial 
-                                un tratamiento de color para impresión etc.
-                            </p>
-                        </div>
-
-                        <div class="step">
-                            <div class="step-header">
-                                <span class="step-number">02</span>
-                                <span class="step-title">BOCETOS CRUDOS</span>
-                            </div>
-                            <p class="step-content">
-                                Conforme las ideas se acentúan me gusta ir haciendo bocetos con varias ideas para el dibujo, 
-                                muy básicas para tener una perspectiva o esqueleto para sentar las bases del dibujo. 
-                                Estos bocetos toman formas simples, no son más que rayones "abstractos"
-                            </p>
-                            <div class="image-placeholder">
-                                <span class="image-icon">🎨</span>
-                                <span class="image-text">Ejemplo de boceto crudo</span>
-                                <p class="image-caption">*Esta comisión tenía como eje el shibari y grandes miembros.*</p>
-                            </div>
-                        </div>
-
-                        <div class="step">
-                            <div class="step-header">
-                                <span class="step-number">03</span>
-                                <span class="step-title">BOCETO FINAL</span>
-                            </div>
-                            <p class="step-content">
-                                Este es el culmen de la retroalimentación, de aquí en adelante todo ya está moldeado a tu gusto. 
-                                A partir de aquí el dibujo es inmutable para añadir o sustraer elementos. 
-                                Cualquier cambio que quieras hacer, este es el punto sin retorno. 
-                                No me gusta aplicar cargos extras por hacer cambios, así que ten en mente cuando decidas proseguir con los siguientes pasos.
-                            </p>
-                            <div class="image-placeholder">
-                                <span class="image-icon">✏️</span>
-                                <span class="image-text">Ejemplo de boceto final</span>
-                                <p class="image-caption">*Hay aspectos más detallados como el tipo de ropa o el fondo detrás.*</p>
-                            </div>
-                        </div>
-
-                        <div class="step">
-                            <div class="step-header">
-                                <span class="step-number">04</span>
-                                <span class="step-title">LINEART Y COLOREADO</span>
-                            </div>
-                            <p class="step-content">
-                                No hay mucho que explicar de aquí en adelante puedes hacer cambios mínimos como tonalidades de color o algún detalle pequeño.
-                            </p>
-                        </div>
-
-                        <div class="step">
-                            <div class="step-header">
-                                <span class="step-number">05</span>
-                                <span class="step-title">ENTREGA FINAL</span>
-                            </div>
-                            <p class="step-content">
-                                Una vez terminado el dibujo se te entregará el archivo en el formato que tú quieras más el archivo .clip donde estuve trabajando. 
-                                Esto más que nada para tener un respaldo fuera de mi espacio de trabajo. Con el archivo en tu poder tienes el derecho de hacer tu voluntad con él, 
-                                con tu permiso, podré subirlo a mis redes. Esto es más por respeto que por otra cosa.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Refund Policy -->
-            <div class="section-box">
-                <div class="box-header">
-                    <span class="window-controls">
-                        <span class="control close"></span>
-                        <span class="control minimize"></span>
-                        <span class="control maximize"></span>
-                    </span>
-                    <span class="window-title">refund_policy.dll</span>
-                </div>
-                <div class="box-content">
-                    <h3 class="subsection-title">POLÍTICAS DE REEMBOLSO</h3>
-                    <p class="content-text">
-                        La verdad no me gustaría llegar a esta conclusión, me apena mucho que el servicio no haya sido de tu agrado por cualquier motivo. 
-                        La política de reembolso solo es válida hasta el momento de terminar el "Boceto final" ya que es la conclusión de la base para el dibujo. 
-                        Si no termina de gustarte, no te agrada mi forma de trabajo o ocurre alguna situación especial se te devuelve el 100% del dinero. 
-                        Sin rencores ni difamaciones, es tu dinero.
-                    </p>
-                    
-                    <div class="refund-highlight">
-                        <span class="refund-icon">💰</span>
-                        <span class="refund-text">100% REEMBOLSO HASTA EL BOCETO FINAL</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Content Limits -->
-            <div class="section-box limits-section">
-                <div class="box-header">
-                    <span class="window-controls">
-                        <span class="control close"></span>
-                        <span class="control minimize"></span>
-                        <span class="control maximize"></span>
-                    </span>
-                    <span class="window-title">content_limits.cfg</span>
-                </div>
-                <div class="box-content">
-                    <h3 class="subsection-title">QUÉ ESTÁ NO DENTRO DE MI LÍMITE SOBRE QUÉ PUEDO DIBUJAR</h3>
-                    <p class="content-text">
-                        Soy una persona bastante abierta al tema de fetiches, yo no soy verdugo ni juez para criticar los gustos de nadie más (yo el primer enfermo). 
-                        <strong>SIN EMBARGO</strong> hay cosas que <strong>NO</strong> estoy dispuesto a trabajar. Aquí está la lista:
-                    </p>
-
-                    <div class="forbidden-list">
-                        <h4 class="forbidden-title">❌ CONTENIDO NO PERMITIDO:</h4>
-                        <ul class="forbidden-items">
-                            <li class="forbidden-item">
-                                <span class="forbidden-icon">🚫</span>
-                                <span class="forbidden-text">PEDOFILIA Y TODOS SUS DERIVADOS</span>
-                            </li>
-                            <li class="forbidden-item">
-                                <span class="forbidden-icon">🚫</span>
-                                <span class="forbidden-text">GOREVENGE</span>
-                            </li>
-                            <li class="forbidden-item">
-                                <span class="forbidden-icon">🚫</span>
-                                <span class="forbidden-text">PORNO VENGANZAS</span>
-                            </li>
-                            <li class="forbidden-item">
-                                <span class="forbidden-icon">🚫</span>
-                                <span class="forbidden-text">ZOOFILIA</span>
-                            </li>
-                            <li class="forbidden-item">
-                                <span class="forbidden-icon">🚫</span>
-                                <span class="forbidden-text">NTR</span>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <div class="acceptance-note">
-                        <span class="acceptance-icon">✅</span>
-                        <span class="acceptance-text">Cualquier cosa fuera de esta lista está perfecto para mí.</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Contact CTA -->
-            <div class="contact-cta">
-                <div class="cta-content">
-                    <h3 class="cta-title">¿LISTO PARA COMENZAR?</h3>
-                    <p class="cta-text">Contacta conmigo a través de cualquiera de mis redes sociales</p>
-                    <a href="index.html#contact" class="cta-button">
-                        <span class="cta-icon">📞</span>
-                        <span class="cta-button-text">VER CONTACTOS</span>
-                    </a>
-                </div>
-            </div>
-        </main>
-
-        <!-- Footer -->
-        <footer class="footer">
-            <div class="footer-content">
-                <p class="footer-text">© 2025 RYUZKA.XYZ - All rights reserved</p>
-                <div class="visitor-counter">
-                    <span class="counter-text">VISITORS: </span>
-                    <span class="counter-number">001337</span>
-                </div>
-            </div>
-        </footer>
+<section id="contacto-inicial">
+  <h2>Primer contacto</h2>
+  <div class="split">
+    <div class="text">
+      <p>Una vez contactas conmigo a través de mis redes, el primer paso es hacer una lluvia de ideas sobre cómo te gustaría tu dibujo, retroalimentación, delimitar el espacio de posibilidades y sentar bases para el desarrollo del dibujo, así como decidimos el precio.</p>
+      <p>La tabla de precios está aquí. En caso de que requieras algo mucho más complicado o algo más sencillo, podemos negociar el precio.</p>
+      <p>Posteriormente pactamos horarios de contacto. ¿Por qué hacer esto? No me gusta molestar a cada rato, entonces me gusta tener un horario fijo para que tengas libertad de responder a los progresos y enfocar el dibujo a como lo imaginas. De igual forma, así puedo acomodar mis tiempos de trabajo y de mis estudios (aún estoy cursando mis estudios superiores).</p>
     </div>
+    <img class="poster" src="assets/price-icons.webp" width="1414" height="2000" alt="Lista de precios de icons: sketch 10 USD u 8 EUR, flat colour 20 USD o 16 EUR, full colour 25 USD o 20 EUR" loading="lazy">
+  </div>
+</section>
 
-    <script src="script.js"></script>
+<section id="desarrollo">
+  <h2>Desarrollo y retroalimentación</h2>
+  <div class="text">
+    <p>Una vez hecho el primer contacto, <strong>pagas tu comisión y establecemos horarios</strong> para no interrumpir nuestras actividades, ¡y comenzamos el trabajo! Porque no solamente es mío: este dibujo es un trabajo colaborativo entre nosotros. El tiempo de desarrollo puede variar dependiendo de la complejidad de la pieza; <strong>normalmente no tardo más de dos semanas en una comisión.</strong></p>
+    <p>Pero si ocurriese cualquier eventualidad, se te avisará y se retomará en el menor tiempo posible.</p>
+    <p>La retroalimentación y el progreso serán diarios o, en su defecto, cada dos días. Normalmente los fines de semana (sábados y domingos) los descanso totalmente, tanto de la universidad como de mis comisiones. Pero si, por ejemplo, me llegase una idea para complementar o seguir con el dibujo, habría retroalimentación. Tú tranquilamente eres libre de responderme hasta el lunes.</p>
+  </div>
+</section>
+
+<section id="proceso">
+  <h2>¿Cómo hago mis dibujos?</h2>
+  <ol class="timeline">
+    <li><div class="time">01</div><h3>Lluvia de ideas</h3><p>Platicamos la idea general del dibujo, comentamos poses, cantidad de OC's o personajes, así como referencias o esquemas de colores, el tamaño, si requieres una resolución especial, un tratamiento de color para impresión, etc.</p></li>
+    <li><div class="time">02</div><h3>Bocetos crudos</h3><p>Conforme las ideas se acentúan, me gusta ir haciendo bocetos con varias ideas para el dibujo, muy básicas, para tener una perspectiva o esqueleto y sentar las bases del dibujo. Estos bocetos toman formas simples, no son más que rayones "abstractos".</p>
+      <figure><div class="signal"><span>SIN SEÑAL</span></div><figcaption>Ejemplo de boceto crudo. Esta comisión tenía como eje el shibari y grandes miembros.</figcaption></figure></li>
+    <li class="lock"><div class="time">03</div><h3>Boceto final</h3><p>Este es el culmen de la retroalimentación: de aquí en adelante todo ya está moldeado a tu gusto. A partir de aquí el dibujo es inmutable para añadir o sustraer elementos. Para cualquier cambio que quieras hacer, este es el punto sin retorno. No me gusta aplicar cargos extra por hacer cambios, así que tenlo en mente cuando decidas proseguir con los siguientes pasos.</p>
+      <figure><div class="signal"><span>SIN SEÑAL</span></div><figcaption>Ejemplo de boceto final. Hay aspectos más detallados, como el tipo de ropa o el fondo detrás.</figcaption></figure></li>
+    <li><div class="time">04</div><h3>Lineart y coloreado</h3><p>No hay mucho que explicar: de aquí en adelante puedes hacer cambios mínimos, como tonalidades de color o algún detalle pequeño.</p></li>
+    <li><div class="time">05</div><h3>Entrega final</h3><p>Una vez terminado el dibujo, se te entregará el archivo en el formato que tú quieras más el archivo .clip donde estuve trabajando. Esto más que nada para tener un respaldo fuera de mi espacio de trabajo. Con el archivo en tu poder tienes el derecho de hacer tu voluntad con él; con tu permiso, podré subirlo a mis redes. Esto es más por respeto que por otra cosa.</p></li>
+  </ol>
+</section>
+
+<section id="reembolso">
+  <h2>100% de reembolso hasta el boceto final</h2>
+  <div class="text">
+    <p>La verdad no me gustaría llegar a esta conclusión; me apena mucho que el servicio no haya sido de tu agrado por cualquier motivo. La política de reembolso solo es válida hasta el momento de terminar el "Boceto final", ya que es la conclusión de la base para el dibujo.</p>
+    <p>Si no termina de gustarte, no te agrada mi forma de trabajo u ocurre alguna situación especial, <strong>se te devuelve el 100% del dinero.</strong> Sin rencores ni difamaciones, es tu dinero.</p>
+  </div>
+</section>
+
+<div class="warning-wrap" id="limites">
+  <div class="warning">
+    <h2>ADVERTENCIA</h2>
+    <p>Soy una persona bastante abierta al tema de fetiches, yo no soy verdugo ni juez para criticar los gustos de nadie más (yo el primer enfermo). SIN EMBARGO, hay cosas que NO estoy dispuesto a trabajar:</p>
+    <ul><li>PEDOFILIA Y TODOS SUS DERIVADOS</li><li>GOREVENGE</li><li>PORNO VENGANZAS</li><li>ZOOFILIA</li><li>NTR</li></ul>
+    <p>Cualquier cosa fuera de esta lista está perfecto para mí.</p>
+  </div>
+</div>
+
+<section id="contacto" class="end">
+  <h2>¿Listo para comenzar?</h2>
+  <p>Contacta conmigo a través de cualquiera de mis redes sociales.</p>
+  <div class="channels">
+    <a href="https://t.me/Ryuzka"><span class="k">TELEGRAM</span><span class="v">@Ryuzka</span></a>
+    <a href="https://twitter.com/Ryuzka_"><span class="k">TWITTER</span><span class="v">@Ryuzka_</span></a>
+    <a href="https://www.furaffinity.net/user/ryuzka"><span class="k">FURAFFINITY</span><span class="v">ryuzka</span></a>
+    <a href="https://www.facebook.com/ryuzkad/"><span class="k">FACEBOOK</span><span class="v">ryuzkad</span></a>
+  </div>
+  <button class="rewind" type="button">◀◀ REBOBINAR</button>
+</section>
+</main>
+
+<footer>© 2026 RYUZKA.XYZ</footer>
 </body>
 </html>

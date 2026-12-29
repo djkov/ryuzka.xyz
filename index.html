@@ -1,118 +1,110 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RYUZKA.XYZ - DIBUJOS Y COMISIONES</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=VT323&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ryuzka: dibujos y comisiones</title>
+<meta name="description" content="Dibujos, icons, escenas y cómic de Ryuzka. Precios, proceso y contacto para comisiones.">
+<meta name="theme-color" content="#070707">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;800&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
 </head>
-<body>
-    <div class="container">
-        <!-- Header with animated title -->
-        <header class="header">
-            <div class="glitch-container">
-                <h1 class="glitch" data-text="RYUZKA.XYZ">RYUZKA.XYZ</h1>
-            </div>
-            <div class="subtitle">
-                <span class="typing-text">DIBUJOS Y COMISIONES</span>
-                <span class="cursor">|</span>
-            </div>
-        </header>
+<body class="home">
 
-        <!-- Navigation -->
-        <nav class="nav">
-            <div class="nav-container">
-                <a href="#home" class="nav-link active">INICIO</a>
-                <a href="terminos.html" class="nav-link">TÉRMINOS</a>
-                <a href="gallery.html" class="nav-link">GALERÍA</a>
-                <a href="merch.html" class="nav-link">MERCH</a>
-                <a href="status.html" class="nav-link">ESTADO</a>
-            </div>
-        </nav>
+<div class="tape" aria-hidden="true"></div>
+<div class="headnoise" aria-hidden="true"></div>
+<div class="tear" aria-hidden="true"></div>
+<div class="osd tl" aria-hidden="true" id="mode">PLAY ▶</div>
+<div class="osd tr" aria-hidden="true">CH 01</div>
+<div class="osd bl" aria-hidden="true" id="clock">SP 00:00:00</div>
+<div class="osd br" aria-hidden="true" data-estado="corto"></div>
 
-        <!-- Main Content -->
-        <main class="main-content">
-            <div class="welcome-box">
-                <div class="box-header">
-                    <span class="window-controls">
-                        <span class="control close"></span>
-                        <span class="control minimize"></span>
-                        <span class="control maximize"></span>
-                    </span>
-                    <span class="window-title">welcome.exe</span>
-                </div>
-                <div class="box-content">
-                    <h2 class="section-title">¡Hola! Bienvenido</h2>
-                    <p class="welcome-text">Esta página es solo para fines informativos. Si estás listo para ponerte en contacto conmigo, utiliza cualquiera de los siguientes enlaces:</p>
-                    
-                    <div class="contact-links">
-                        <div class="contact-item">
-                            <span class="contact-icon">📱</span>
-                            <span class="contact-text">¡En Telegram puedes contactarme por el usuario</span>
-                            <a href="https://t.me/Ryuzka" class="contact-link">@Ryuzka</a>
-                        </div>
-                        
-                        <div class="contact-item">
-                            <span class="contact-icon">🎨</span>
-                            <span class="contact-text">En FurAffinity:</span>
-                            <a href="https://www.furaffinity.net/user/ryuzka" class="contact-link">furaffinity.net/user/ryuzka</a>
-                        </div>
-                        
-                        <div class="contact-item">
-                            <span class="contact-icon">📘</span>
-                            <span class="contact-text">En Facebook:</span>
-                            <a href="https://www.facebook.com/ryuzkad/" class="contact-link">facebook.com/ryuzkad</a>
-                        </div>
-                        
-                        <div class="contact-item">
-                            <span class="contact-icon">🐦</span>
-                            <span class="contact-text">En Twitter como</span>
-                            <a href="https://twitter.com/Ryuzka_" class="contact-link">@Ryuzka_</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+<header class="hero">
+  <div class="bg"><img src="assets/comic-panel.jpg" alt=""></div>
+  <div class="title">
+    <h1>RYUZKA</h1>
+    <div class="tag">DIBUJOS · COMISIONES · CÓMIC</div>
+    <a class="state" href="status.html" data-estado="largo"></a>
+  </div>
+</header>
 
-            <!-- Status indicator -->
-            <div class="status-box">
-                <div class="status-indicator">
-                    <span class="status-dot"></span>
-                    <span class="status-text">ACCEPTING COMMISSIONS</span>
-                </div>
-            </div>
+<nav class="menu" aria-label="Principal">
+  <a href="index.html" aria-current="page">INICIO</a>
+  <a href="gallery.html">GALERÍA</a>
+  <a href="#precios">PRECIOS</a>
+  <a href="merch.html">MERCH</a>
+  <a href="terminos.html">TÉRMINOS</a>
+  <a href="status.html">ESTADO</a>
+  <a href="#contacto">CONTACTO</a>
+</nav>
 
-            <!-- Quick links -->
-            <div class="quick-links">
-                <a href="terminos.html" class="quick-link">
-                    <span class="link-icon">📋</span>
-                    <span class="link-text">VER TÉRMINOS Y PRECIOS</span>
-                </a>
-                <a href="gallery.html" class="quick-link">
-                    <span class="link-icon">🖼️</span>
-                    <span class="link-text">VER GALERÍA</span>
-                </a>
-                <a href="status.html" class="quick-link">
-                    <span class="link-icon">⏳</span>
-                    <span class="link-text">ESTADO DE COMISIONES</span>
-                </a>
-            </div>
-        </main>
+<main>
+<section id="galeria">
+  <div class="chapter">CAP. 01</div>
+  <h2>Galería</h2>
+  <p class="intro hint">Pasa el cursor sobre una viñeta para devolverle el color.</p>
+  <div class="panels">
+    <figure class="panel p1"><img src="assets/bedroom.webp" alt="Mapache con control de videojuego sentado en su cuarto, con un amigo en la puerta" loading="lazy"></figure>
+    <figure class="panel p2"><img src="assets/comic-page.webp" alt="Página de cómic en blanco y negro con tres viñetas" loading="lazy"></figure>
+    <figure class="panel p3"><img src="assets/red-profile.webp" alt="Lobo con cuernos de perfil sobre fondo rojo" loading="lazy"></figure>
+    <figure class="panel p4"><img src="assets/price-icons.webp" alt="Cuatro ejemplos de icons" loading="lazy"></figure>
+  </div>
+  <a class="go" href="gallery.html">VER LA GALERÍA</a>
+</section>
 
-        <!-- Footer -->
-        <footer class="footer">
-            <div class="footer-content">
-                <p class="footer-text">© 2025 RYUZKA.XYZ - All rights reserved</p>
-                <div class="visitor-counter">
-                    <span class="counter-text">VISITORS: </span>
-                    <span class="counter-number">001337</span>
-                </div>
-            </div>
-        </footer>
-    </div>
+<section id="precios">
+  <div class="chapter">CAP. 02</div>
+  <h2>Precios</h2>
+  <p class="intro">Icons, headshots y PFP. Escenas completas y páginas de cómic se cotizan aparte.</p>
+  <ul class="dvd">
+    <li><span class="n">01</span><span>SKETCH<span class="d">Boceto limpio, sin color.</span></span><span class="price">10 USD / 8 EUR</span></li>
+    <li><span class="n">02</span><span>FLAT COLOUR<span class="d">Lineart final con colores planos.</span></span><span class="price">20 USD / 16 EUR</span></li>
+    <li><span class="n">03</span><span>FULL COLOUR<span class="d">Render completo con luces y sombras.</span></span><span class="price">25 USD / 20 EUR</span></li>
+    <li><span class="n">04</span><span>ESCENA / CÓMIC<span class="d">Cuerpo completo, fondo, varias viñetas.</span></span><span class="price">A COTIZAR</span></li>
+  </ul>
+</section>
 
-    <script src="script.js"></script>
+<section id="proceso">
+  <div class="chapter">CAP. 03</div>
+  <h2>Proceso</h2>
+  <p class="intro">Pagas al inicio y acordamos horarios para no interrumpirnos. Normalmente no tardo más de dos semanas.</p>
+  <ol class="timeline">
+    <li><div class="time">00:00:00</div><h3>Lluvia de ideas</h3><p>Me cuentas qué tienes en mente: personaje, pose, ambiente y referencias.</p></li>
+    <li><div class="time">00:02:14</div><h3>Bocetos crudos</h3><p>Varias opciones rápidas para encontrar la composición.</p></li>
+    <li class="lock"><div class="time">00:05:40</div><h3>Boceto final</h3><p>A partir de aquí el dibujo ya no cambia: no se añaden ni quitan elementos. No me gusta cobrar extra por cambios, así que piénsalo bien.</p></li>
+    <li><div class="time">00:09:03</div><h3>Lineart y color</h3><p>Solo cambios mínimos: tonos o detalles pequeños.</p></li>
+    <li><div class="time">00:13:37</div><h3>Entrega final</h3><p>Tu archivo en el formato que quieras, más el .clip de trabajo. Con tu permiso, lo subo a mis redes.</p></li>
+  </ol>
+  <p><strong>Reembolso del 100%</strong> hasta terminar el boceto final. Sin rencores ni difamaciones: es tu dinero.</p>
+  <a class="go" href="terminos.html">LEER LOS TÉRMINOS</a>
+</section>
+
+<div class="warning-wrap" id="limites">
+  <div class="warning">
+    <h2>ADVERTENCIA</h2>
+    <p>Soy bastante abierto con los fetiches. No soy verdugo ni juez de nadie. Sin embargo, este artista NO dibuja:</p>
+    <ul><li>PEDOFILIA</li><li>GOREVENGE</li><li>PORNO VENGANZA</li><li>ZOOFILIA</li><li>NTR</li></ul>
+    <p>Cualquier cosa fuera de esta lista está perfecto para mí.</p>
+  </div>
+</div>
+
+<section id="contacto" class="end">
+  <div class="chapter">CAP. 04</div>
+  <h2>FIN</h2>
+  <p>Escríbeme por cualquiera de estas redes.</p>
+  <div class="channels">
+    <a href="https://t.me/Ryuzka"><span class="k">TELEGRAM</span><span class="v">@Ryuzka</span></a>
+    <a href="https://twitter.com/Ryuzka_"><span class="k">TWITTER</span><span class="v">@Ryuzka_</span></a>
+    <a href="https://www.furaffinity.net/user/ryuzka"><span class="k">FURAFFINITY</span><span class="v">ryuzka</span></a>
+    <a href="https://www.facebook.com/ryuzkad/"><span class="k">FACEBOOK</span><span class="v">ryuzkad</span></a>
+  </div>
+  <button class="rewind" type="button">◀◀ REBOBINAR</button>
+</section>
+</main>
+
+<footer>© 2026 RYUZKA.XYZ</footer>
 </body>
 </html>
