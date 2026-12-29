@@ -49,67 +49,25 @@ $$('.menu a').forEach(a => a.addEventListener('click', glitch));
 $('.rewind').addEventListener('click', () => { glitch(); scrollTo({ top: 0 }); });
 
 /* ---------- estado.txt ---------- */
-const STAGES = { 'en cola': 0, 'ideas': 1, 'bocetos': 2, 'boceto final': 3, 'color': 4, 'terminada': 5 };
 const plain = s => s.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 
+// true for "comisiones: abiertas", false for "cerradas", null if neither is there
 function parseEstado(text) {
-  const out = { open: null, list: [] };
-  for (const raw of text.split(/\r?\n/)) {
-    const line = raw.replace(/^\uFEFF/, '').trim();
-    if (!line || line.startsWith('//')) continue;
-    if (line.includes('|')) {
-      const [code, name = '', stage = ''] = line.split('|').map(s => s.trim());
-      out.list.push({ code, name, stage });
-    } else if (plain(line).startsWith('comisiones')) {
-      const value = plain(line.split(':').slice(1).join(':'));
-      if (value.startsWith('abiert')) out.open = true;
-      if (value.startsWith('cerrad')) out.open = false;
-    }
+  for (const line of text.split(/\r?\n/).map(plain)) {
+    const found = line.match(/^comisiones\s*:\s*(abiert|cerrad)/);
+    if (found) return found[1] === 'abiert';
   }
-  return out;
-}
-
-function el(tag, cls, text) {
-  const e = document.createElement(tag);
-  if (cls) e.className = cls;
-  if (text) e.textContent = text;
-  return e;
-}
-
-function queueRow({ code, name, stage }) {
-  const li = el('li');
-  const info = el('span', 'stage', stage);
-  const level = STAGES[plain(stage)];
-  if (level !== undefined) {
-    const bar = el('span', 'level');
-    bar.setAttribute('aria-hidden', 'true');
-    for (let i = 1; i <= 5; i++) bar.append(el('i', i <= level ? 'on' : ''));
-    info.append(bar);
-  }
-  li.append(el('span', 'n', code), el('span', '', name), info);
-  return li;
+  return null;
 }
 
 async function loadEstado() {
-  const queue = $('#cola');
-  const note = $('#cola-nota');
-  try {
-    const res = await fetch('estado.txt', { cache: 'no-cache' });
-    if (!res.ok) throw new Error(res.status);
-    const { open, list } = parseEstado(await res.text());
-    if (open !== null) {
-      $$('[data-estado="corto"]').forEach(e => { e.textContent = open ? 'ABIERTO' : 'CERRADO'; });
-      $$('[data-estado="largo"]').forEach(e => { e.textContent = open ? 'COMISIONES ABIERTAS' : 'COMISIONES CERRADAS'; });
-    }
-    if (!queue) return;
-    queue.replaceChildren(...list.map(queueRow));
-    queue.hidden = !list.length;
-    note.textContent = list.length ? '' : 'No hay comisiones en la lista ahora mismo.';
-  } catch {
-    if (note) note.textContent = 'No se pudo cargar la lista. Escríbeme y te digo cómo va tu comisión.';
-  }
+  const res = await fetch('estado.txt', { cache: 'no-cache' });
+  const open = res.ok ? parseEstado(await res.text()) : null;
+  if (open === null) return;
+  $$('[data-estado="corto"]').forEach(e => { e.textContent = open ? 'ABIERTO' : 'CERRADO'; });
+  $$('[data-estado="largo"]').forEach(e => { e.textContent = open ? 'COMISIONES ABIERTAS' : 'COMISIONES CERRADAS'; });
 }
-loadEstado();
+loadEstado().catch(() => {});
 
 /* ---------- filters (gallery, merch) ---------- */
 const filters = $$('.filters button');

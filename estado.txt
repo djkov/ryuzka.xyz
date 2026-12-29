@@ -1,19 +1,6 @@
 // ESTADO DE COMISIONES
-// Este archivo controla el estado en todas las páginas del sitio.
-// Las líneas que empiezan con // no se muestran.
+// Este archivo controla el letrero de abierto o cerrado en todas las páginas.
+// Los dibujos en proceso vienen del tablero de Notion, no de aquí.
 
 // Escribe "abiertas" o "cerradas":
 comisiones: abiertas
-
-// La lista. Una comisión por línea, así:
-//   código | descripción | etapa
-//
-// Etapas: en cola, ideas, bocetos, boceto final, color, terminada
-//
-// Es una página pública: usa el código, no el nombre del cliente.
-
-001 | Character Design | en cola
-004 | Fan Art          | en cola
-002 | Couple Art       | color
-003 | OC Design        | bocetos
-000 | Portfolio        | terminada

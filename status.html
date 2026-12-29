@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Estado de las comisiones de Ryuzka</title>
-<meta name="description" content="Comisiones abiertas o cerradas y la lista de trabajos en curso de Ryuzka.">
+<meta name="description" content="Comisiones abiertas o cerradas y los dibujos en proceso de Ryuzka.">
 <meta name="theme-color" content="#070707">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,15 +18,14 @@
 <div class="headnoise" aria-hidden="true"></div>
 <div class="tear" aria-hidden="true"></div>
 <div class="osd tl" aria-hidden="true" id="mode">PLAY ▶</div>
-<div class="osd tr" aria-hidden="true">CH 05</div>
+<div class="osd tr" aria-hidden="true">CH 03</div>
 <div class="osd bl" aria-hidden="true" id="clock">SP 00:00:00</div>
 <div class="osd br" aria-hidden="true" data-estado="corto"></div>
 
 <nav class="menu" aria-label="Principal">
   <a href="index.html">INICIO</a>
-  <a href="gallery.html">GALERÍA</a>
+  <a href="index.html#galeria">GALERÍA</a>
   <a href="index.html#precios">PRECIOS</a>
-  <a href="merch.html">MERCH</a>
   <a href="terminos.html">TÉRMINOS</a>
   <a href="status.html" aria-current="page">ESTADO</a>
   <a href="#contacto">CONTACTO</a>
@@ -39,11 +38,12 @@
 </header>
 
 <section>
-  <h2>En la mesa</h2>
-  <p class="intro">Busca tu comisión por su código. Las barras marcan los cinco pasos: ideas, bocetos, boceto final, color y terminada.</p>
-  <ul class="dvd" id="cola" hidden></ul>
-  <p id="cola-nota" role="status">Cargando la lista…</p>
-  <noscript><p>Activa JavaScript para ver la lista, o escríbeme y te digo cómo va tu comisión.</p></noscript>
+  <h2>Dibujos en proceso</h2>
+  <p class="intro">Busca tu comisión en el tablero. Se actualiza solo desde mi Notion.</p>
+  <div class="board">
+    <iframe src="https://acoustic-aftermath-d02.notion.site/ebd//1788b30e762d8356a5a181d5fbbe6453?v=9198b30e762d8345b78588a1b1ae3b6e" title="Tablero de comisiones en Notion"></iframe>
+  </div>
+  <a class="go" href="https://acoustic-aftermath-d02.notion.site/ebd//1788b30e762d8356a5a181d5fbbe6453?v=9198b30e762d8345b78588a1b1ae3b6e">ABRIR EN NOTION</a>
 </section>
 
 <section id="contacto" class="end">
@@ -59,6 +59,6 @@
 </section>
 </main>
 
-<footer>© 2026 RYUZKA.XYZ</footer>
+<footer>© 2026 RYUZKA.XYZ<br>Site by <a href="https://x.com/djkov_">@djkov_</a></footer>
 </body>
 </html>
