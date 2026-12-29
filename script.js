@@ -46,7 +46,7 @@ function glitch() {
   }, 5000 + Math.random() * 14000);
 })();
 $$('.menu a').forEach(a => a.addEventListener('click', glitch));
-$('.rewind').addEventListener('click', () => { glitch(); scrollTo({ top: 0 }); });
+$('.rewind')?.addEventListener('click', () => { glitch(); scrollTo({ top: 0 }); });
 
 /* ---------- estado.txt ---------- */
 const plain = s => s.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
